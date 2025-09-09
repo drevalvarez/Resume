@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Resume</title>
+<style>
+    
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background-color: #000;
+        color: #fff;
+        line-height: 1.6;
+        padding: 20px;
+    }
+
+    .resume-container {
+        max-width: 900px;
+        margin: 0 auto;
+        background-color: #111;
+        border-left: 5px solid #1e90ff; /* Blue accent */
+        border-right: 5px solid #1e90ff;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    /* Top section */
+    .top-section {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .profile-pic {
+        width: 100px;
+        height: 100px;
+        border-radius: 8px;
+        object-fit: cover;
+        border: 2px solid #1e90ff;
+        transition: transform 0.3s;
+    }
+
+    .profile-pic:hover {
+        transform: scale(1.1);
+        cursor: pointer;
+    }
+
+    .personal-info h1 {
+        color: #1e90ff;
+        margin-bottom: 5px;
+    }
+
+    .personal-info p {
+        margin-bottom: 3px;
+    }
+
+    /* Sections */
+    .section {
+        margin-top: 20px;
+    }
+
+    .section h2 {
+        color: #1e90ff;
+        margin-bottom: 10px;
+        border-bottom: 1px solid #1e90ff;
+        padding-bottom: 5px;
+    }
+
+    ul {
+        list-style-type: disc;
+        margin-left: 20px;
+    }
+
+    /* Social icons */
+    .social-icons {
+        margin-top: 30px;
+        display: flex;
+        gap: 15px;
+    }
+
+    .social-icons a {
+        color: #fff;
+        font-size: 24px;
+        transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+        color: #1e90ff;
+    }
+
+    /* Responsive */
+    @media(max-width: 600px) {
+        .top-section {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+</style>
+<!-- Include font-awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="resume-container">
+    <div class="top-section">
+        <a href="#"><img src= "picture/Resumepicture.jpg" alt="ID Photo" class="profile-pic"></a>
+        <div class="personal-info">
+            <h1>Dandreb A Abrea</h1>
+            <p>Address: Malabon city</p>
+            <p>Contact: 0909982972</p>
+            <p>Email: drevabrea2@gmail.com</p>
+            <p>Birthday: 08/05/04 | Age: 21 | Height: 5'8" | Weight: 64kg</p>
+            <p>Nickname: Drev | Nationality: Filipino | Religion: Christian</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Objective</h2>
+        <p> i want to applie because i want to gain more experience since i'm a fresh graduate </p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>Java script </li>
+            <li>Cs#</li>
+            <li>PhP</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <p>Global Reciprocal Colleges, BSIT, 2ndyear </p>
+    </div>
+
+
+    <div class="section">
+        <h2>Work Experience</h2>
+        <p>Pocari | Merchandiser | 1YR</p>
+    </div>
+
+    <div class="section">
+        <h2>Character References</h2>
+        <ul>
+            <li>Jane - 094462789</li>                      
+        </ul>
+    </div>
+
+    <div class="social-icons">
+        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fas fa-envelope"></i></a>
+    </div>
+</div>
+
+</body>
+</html>
+
